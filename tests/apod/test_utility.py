@@ -51,7 +51,7 @@ class TestApod(unittest.TestCase):
         {
             "datetime": datetime(2013, 3, 11),
             # this illustrates problematic, but still functional parsing of the copyright 
-            "copyright": 'Martin RietzeAlien Landscapes on Planet Earth',
+            "copyright": 'Martin Rietze (Alien Landscapes on Planet Earth)',
             "date": "2013-03-11",
             "explanation": "Why does a volcanic eruption sometimes create lightning? Pictured above, the Sakurajima volcano in southern Japan was caught erupting in early January. Magma bubbles so hot they glow shoot away as liquid rock bursts through the Earth's surface from below.  The above image is particularly notable, however, for the lightning bolts caught near the volcano's summit.  Why lightning occurs even in common thunderstorms remains a topic of research, and the cause of volcanic lightning is even less clear. Surely, lightning bolts help quench areas of opposite but separated electric charges. One hypothesis holds that catapulting magma bubbles or volcanic ash are themselves electrically charged, and by their motion create these separated areas. Other volcanic lightning episodes may be facilitated by charge-inducing collisions in volcanic dust. Lightning is usually occurring somewhere on Earth, typically over 40 times each second.",
             "hdurl": "https://apod.nasa.gov/apod/image/1303/volcano_reitze_1280.jpg",

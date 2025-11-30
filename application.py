@@ -297,7 +297,8 @@ def apod():
             return _abort(400, 'Bad Request: invalid field combination passed.')
 
     except ValueError as ve:
-        return _abort(400, str(ve), False)
+        LOG.error(f"ValueError: {ve}")
+        return _abort(400, "Bad Request: invalid parameter value.", False)
 
     except Exception as ex:
 
