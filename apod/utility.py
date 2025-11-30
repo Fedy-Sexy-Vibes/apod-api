@@ -206,6 +206,7 @@ def _copyright(soup):
                     if stuff:
                         copyright_text = stuff.strip(' ')
         try:
+            copyright_text = " ".join(copyright_text.split())
             copyright_text = copyright_text.encode('latin1').decode('cp1252')
         except Exception as ex:
             LOG.error(str(ex))
